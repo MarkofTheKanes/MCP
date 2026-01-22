@@ -53,7 +53,7 @@ uv run main.py
 1. Create and activate a virtual environment:
 
 ```bash
-python -m venv .venv
+python -m venv .venv # use python3 command on ubuntu
 source .venv/bin/activate  # On Windows: .venv\Scripts\activate
 ```
 
@@ -66,7 +66,7 @@ pip install anthropic python-dotenv prompt-toolkit "mcp[cli]==1.8.0"
 3. Run the project
 
 ```bash
-python main.py
+python main.py # use python3 command on ubuntu
 ```
 
 ## Usage
